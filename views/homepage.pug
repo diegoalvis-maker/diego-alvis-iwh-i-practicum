@@ -1,0 +1,17 @@
+doctype html
+html
+  head
+    title= title
+  body
+    h1= title
+    table
+      tr
+        th Name
+        th Species 
+        th Bio
+      each planta in data
+        tr
+          td= planta.properties.name
+          td= planta.properties.species 
+          td= planta.properties.b 
+    a(href="/update-cobj") Add to this table

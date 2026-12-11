@@ -1,0 +1,15 @@
+doctype html
+html
+  head
+    title= title
+  body
+    h1= title
+    a(href="/") Return to the homepage
+    form(action="/update-cobj" method="POST")
+      label(for="campo1") Name
+      input(type="text" id="campo1" name="name")
+      label(for="campo2") Species
+      input(type="text" id="campo2" name="species")
+      label(for="campo3") Bio
+      input(type="text" id="campo3" name="b")
+      button(type="submit") Guardar
